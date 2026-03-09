@@ -1,0 +1,9 @@
+{
+  "Level 1: Greetings": {"Hello": "Kumusta", "Good morning": "Magandang umaga", "Good night": "Magandang gabi", "Goodbye": "Paalam", "Thank you": "Salamat"},
+  "Level 2: Essentials": {"Yes": "Oo", "No": "Hindi", "Maybe": "Siguro", "Please": "Paki", "Excuse me": "Maki-raan"},
+  "Level 3: Numbers & Shopping": {"One": "Isa", "Two": "Dalawa", "Three": "Tatlo", "How much?": "Magkano?", "Expensive": "Mahal"},
+  "Level 4: Food & Dining": {"Eat": "Kain", "Drink": "Inom", "Water": "Tubig", "Delicious": "Masarap", "Hungry": "Gutom"},
+  "Level 5: Transportation": {"Car": "Kotse", "Street": "Kalsada", "Left": "Kaliwa", "Right": "Kanan", "Stop": "Hinto"},
+  "Level 6: Time & Days": {"Now": "Ngayon", "Tomorrow": "Bukas", "Yesterday": "Kahapon", "Today": "Ngayong araw", "Wait": "Hintay"},
+  "Level 7: Common Actions": {"Walk": "Lakad", "Run": "Takbo", "Sit": "Upo", "Stand": "Tayo", "Sleep": "Tulog"}
+}
